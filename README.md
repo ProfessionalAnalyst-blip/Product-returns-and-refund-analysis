@@ -51,3 +51,28 @@ The objective of this project is to analyse historical e-commerce order and retu
 
 - **SQL Server:** Data extraction, data cleaning, transformation, and analysis.
 - **Power BI:** Interactive dashboards, visualizations, and business insights.
+
+Business Recommendations
+1. Improve Product Quality: Focus on products with high quality-related returns
+   by strengthening quality checks and monitoring underperforming sellers.
+
+3. Address Sizing Issues: Standardize size charts and provide accurate product
+   measurements to reduce size-related returns, particularly in Fashion categories.
+
+5. Optimize High-Return Categories: Investigate Fashion - Women, Fashion - Men,
+   and Footwear to identify products and brands contributing to high return volumes.
+
+7. Review Sales Events: Analyze return patterns across sales events and improve
+   promotional strategies to minimize avoidable returns.
+
+9. Improve Regional Performance: Investigate Maharashtra's high return volume and
+   identify regional product or delivery issues contributing to returns.
+
+12. Monitor Payment Methods: Compare return rates across UPI and COD to understand
+    differences in customer return behaviour and improve payment-related processes.
+
+14. Optimize Refund Management: Monitor refund amounts and processing times to identify
+    opportunities to reduce refund-related operational costs.
+
+16. Improve Delivery Performance: Focus on regions experiencing delivery delays and
+    evaluate their relationship with product returns to improve delivery reliability.
